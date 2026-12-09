@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gravity Rooms — ViPh's Studio</title>
+  <meta name="description" content="Gravity Rooms: salas para ver YouTube sincronizado, hablar por voz y chatear con tus amigos." />
+  <style>
+    :root { --a: #4CAF50; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; background: #0f0f0f; color: #fff; font-family: "Segoe UI", system-ui, sans-serif; display: flex; flex-direction: column; }
+    main { flex: 1; width: min(860px, 100%); margin: 0 auto; padding: 72px 24px 40px; }
+    h1 { margin: 0; font-size: clamp(44px, 9vw, 76px); font-weight: 900; letter-spacing: -3px; line-height: .95; }
+    h1 span { display: block; font-size: .28em; letter-spacing: .6em; color: var(--a); margin-top: 10px; }
+    .lead { font-size: 19px; color: #bbb; max-width: 560px; line-height: 1.5; margin: 26px 0 40px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+    .card { padding: 18px; border-radius: 16px; background: #151515; border: 1px solid rgba(255,255,255,.07); }
+    .card b { display: block; margin-bottom: 6px; }
+    .card p { margin: 0; color: #999; font-size: 14px; line-height: 1.5; }
+    h2 { margin: 48px 0 10px; font-size: 20px; }
+    p, li { color: #bbb; line-height: 1.6; }
+    a { color: #81c784; }
+    footer { padding: 24px; text-align: center; color: #666; font-size: 13px; border-top: 1px solid rgba(255,255,255,.06); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>GRAVITY<span>ROOMS</span></h1>
+    <p class="lead">Salas para ver y escuchar YouTube con tus amigos al mismo tiempo, hablar por voz y chatear. Una app de ViPh's Studio para Windows y Android.</p>
+
+    <div class="grid">
+      <div class="card"><b>YouTube sincronizado</b><p>Si alguien pausa o adelanta, le pasa a todos. Con buscador propio y cola compartida.</p></div>
+      <div class="card"><b>Tu YouTube, opcional</b><p>Si vinculas tu cuenta, ves tus suscripciones y tus "Me gusta", y el autoplay de tus videos sigue tus gustos.</p></div>
+      <div class="card"><b>Voz y pantalla</b><p>Habla con tu sala, comparte pantalla o cámara cuando quieras.</p></div>
+      <div class="card"><b>Amigos y salas</b><p>Agrega amigos por @usuario, crea salas privadas, de amigos o públicas.</p></div>
+    </div>
+
+    <h2>Uso de datos de Google / YouTube</h2>
+    <p>Vincular YouTube es opcional. Gravity Rooms solo pide permiso de <b>lectura</b> (<code>youtube.readonly</code>) para mostrarte tus suscripciones y tus videos con "Me gusta" y para elegir el siguiente video del autoplay. No publica, no comenta, no modifica nada de tu cuenta y nunca ve tu contraseña. Puedes desvincularla cuando quieras desde la app.</p>
+    <p>Detalles completos en la <a href="privacidad.html">Política de privacidad</a>.</p>
+  </main>
+  <footer>© 2026 ViPh's Studio · <a href="privacidad.html">Privacidad</a> · Contacto: <a href="mailto:john.liberona.i@gmail.com">john.liberona.i@gmail.com</a></footer>
+</body>
+</html>
